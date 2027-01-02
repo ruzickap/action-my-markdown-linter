@@ -7,7 +7,7 @@
   },
   "overrides": {
     "katex": "0.19.5",
-    "minimatch": "11.0.30",
+    "minimatch": "11.0.31",
     "re2js": "2.13.1"
   }
 }
